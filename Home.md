@@ -15,7 +15,7 @@ PixelForce除了提供在线图形化操作界面外，还提供了Open API方�
 
 下面的视频是一个简单的背景重绘的API调用过程：
 
-https://www.youtube.com/watch?v=5bj3YOE-9vE
+<iframe width="560" height="315" src="https://www.youtube.com/embed/5bj3YOE-9vE?si=IbZCZ3VZiZqy70Oq" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
 ![image](https://github.com/hiforce/pixel-force-open-client/assets/11450506/253db8c1-6582-48c4-8b01-3366aa4c5a43)
 
