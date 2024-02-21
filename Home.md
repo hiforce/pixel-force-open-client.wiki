@@ -11,7 +11,15 @@ PixelForce除了提供在线图形化操作界面外，还提供了Open API方�
 1. 首先需要登录原力道场（[https://www.hiforce.net](https://www.hiforce.net)） 注册账号，并开通GPU容器，镜像需要选择 ComfyUI 类型
 2. 在原力道场的账号管理中，生成用于API访问的Access Key以及 Access Secret凭证
 3. 创建Java工程，并在pom.xml中，引入PixelForce客户端包
+```xml
+<dependency>
+  <groupId>com.hiforce.pixel.open</groupId>
+  <artifactId>pixel-force-open-client</artifactId>
+  <version>1.0.1</version>
+</dependency>
+```
 4. 参考我们提供的样例，进行API调用
+   参考代码地址：https://github.com/hiforce/pixel-force-open-client/tree/main/pixel-force-open-sample
 
 下面的视频是一个简单的背景重绘的API调用过程（点击后播放）：
 
