@@ -13,14 +13,9 @@ PixelForce除了提供在线图形化操作界面外，还提供了Open API方�
 3. 创建Java工程，并在pom.xml中，引入PixelForce客户端包
 4. 参考我们提供的样例，进行API调用
 
-下面的视频是一个简单的背景重绘的API调用过程：
+下面的视频是一个简单的背景重绘的API调用过程（点击后播放）：
+
 <a href="https://youtu.be/5bj3YOE-9vE?si=s0Tf00iBqSAy7PsH" target="blank" title="用API进行背景重绘">
   <img src="https://github.com/hiforce/pixel-force-open-client/assets/11450506/8df89473-93b0-47f4-95c4-56f7ac75eaf7"/>
 </a>
-
-
-
-![image](https://github.com/hiforce/pixel-force-open-client/assets/11450506/253db8c1-6582-48c4-8b01-3366aa4c5a43)
-
-![image](https://github.com/hiforce/pixel-force-open-client/assets/11450506/eafa173a-2c94-495c-9463-159b182ea6ec)
 
