@@ -11,4 +11,4 @@ Quick Start
 
 调用PixelForce
 * [环境准备](https://github.com/hiforce/pixel-force-open-client/wiki/Prepare-Env-CN)
-* [文本换脸场景](https://github.com/hiforce/pixel-force-open-client/wiki/Text-Swap-Face-Sample-CN)
+* [文本换脸场景](https://github.com/hiforce/pixel-force-open-client/wiki/%E6%96%87%E6%9C%AC%E6%8D%A2%E8%84%B8%E5%9C%BA%E6%99%AF%E6%A0%B7%E4%BE%8B)
