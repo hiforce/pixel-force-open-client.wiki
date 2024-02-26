@@ -8,3 +8,7 @@ Quick Start
 
 快速开始
 * [调用ComfyUI通用流程](https://github.com/hiforce/pixel-force-open-client/wiki/%E8%B0%83%E7%94%A8ComfyUI%E9%80%9A%E7%94%A8%E6%B5%81%E7%A8%8B)
+
+调用PixelForce
+* [环境准备](https://github.com/hiforce/pixel-force-open-client/wiki/Prepare-Env-CN)
+* [文本换脸场景](https://github.com/hiforce/pixel-force-open-client/wiki/Text-Swap-Face-Sample-CN)
