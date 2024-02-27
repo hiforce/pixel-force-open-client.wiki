@@ -2,6 +2,7 @@
 
 Quick Start
 * [Invoke ComfyUI Workflow](https://github.com/hiforce/pixel-force-open-client/wiki/General-ComfyUI-Workflow-Invoke)
+* [Text Swap Face](https://github.com/hiforce/pixel-force-open-client/wiki/Text-Swap-Face-Sample)
 
 ---
 [首页](https://github.com/hiforce/pixel-force-open-client/wiki)
