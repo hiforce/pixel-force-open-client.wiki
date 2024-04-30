@@ -10,6 +10,7 @@ In addition to providing an online graphical interface, PixelForce also offers a
 * High-quality Background Removal
 * High-quality White Background Image (TBD): [To DO]
 * High-quality upscale image to 4K
+
   ![upscale_sample](https://github.com/hiforce/pixel-force-open-client/assets/11450506/1f196674-073d-4257-bd41-3e6ed039fb7a)
 
 **Based on PixelForce OpenAPI Drawing Steps:**
